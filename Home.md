@@ -4,7 +4,7 @@ This is the home of the Yaapu Frsky Lua ground control station, a [LUA](https://
 
 This is an independent script which allows viewing and changing ArduPilot parameters from the above transmitters, as well as sending a few commands. For the display of Frsky telemetry using ArduPilot's Frsky passthrough capability, see the [Yaapu Frsky Telemetry Script](https://github.com/yaapu/FrskyTelemetryScript.git).
 
-**_This capability is only included in ArduPilot custom builds from this [development branch](https://github.com/yaapu/ardupilot/tree/frsky_telem_bidirectional)_**
+**_This capability is only included in ArduPilot custom builds from this [development branch](https://github.com/yaapu/ardupilot/tree/frsky_telem_bidirectional)_ and is not for general use yet**
 
 ## Wiki Page Index
 
