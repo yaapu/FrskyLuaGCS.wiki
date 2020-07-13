@@ -5,12 +5,13 @@ When the Yaapu FrskyGCS script begins it first identifies the vehicle type. It t
 For any vehicle type it will load files named:
 - default_commands.lua
 - default_params.lua
+
 Then files matching the vehicle type:
 - &lt;vehicle frametype&gt;_params_x.lua _(copter_params_1.lua, plane_params_1.lua, etc)_
 - &lt;vehicle frametype&gt;_tune.lua _(copter_tune.lua, plane_tune.lua, etc)_
 - &lt;vehicle frametype&gt;_commands_x.lua _(copter_commands_1.lua, plane_commands_1.lua, etc)_
 
-Note: that plane will load not only plane files but qplane files if a QuadPlane is enabled; and copter will also load heli files if a heli frame.
+Note: plane will load not only plane files but qplane files if a QuadPlane is enabled; and copter will also load heli files if a heli frame.
 
  In addition, it will look for pages in the **MODELS/yaapu** subdirectory for Taranis type transmitters, or the **SCRIPTS/YAAPU/CFG** directory for Horus types,  with file names in these formats:
 
