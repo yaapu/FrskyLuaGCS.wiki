@@ -8,14 +8,14 @@ This is an independent script which allows viewing and changing ArduPilot parame
 
 ## Wiki Page Index
 
-- [Hardware/Software Requirements](https://github.com/Hwurzburg/FrskyLuaGCS/wiki/1-Hardware-Software-Requirements)
-- [Taranis/QX7 Setup](https://github.com/Hwurzburg/FrskyLuaGCS/wiki/2-Taranis-Setup)
-- [Horus Setup](https://github.com/Hwurzburg/FrskyLuaGCS/wiki/3-Horus-Setup)
-- [Operation](https://github.com/Hwurzburg/FrskyLuaGCS/wiki/4-Operation)
-- [Display Abbreviations](https://github.com/Hwurzburg/FrskyLuaGCS/wiki/5-Abbreviations)
-- [Adding Custom Pages](https://github.com/Hwurzburg/FrskyLuaGCS/wiki/6-Customization)
-- [Advanced Customizaton](https://github.com/Hwurzburg/FrskyLuaGCS/wiki/7-Advanced-Customization)
-- [Technical Deep Dive](https://github.com/Hwurzburg/FrskyLuaGCS/wiki/8-Technical-Deep-Dive)
+- [Hardware/Software Requirements](https://github.com/yaapu/FrskyLuaGCS/wiki/1-Hardware-Software-Requirements)
+- [Taranis/QX7 Setup](https://github.com/yaapu/FrskyLuaGCS/wiki/2-Taranis-Setup)
+- [Horus Setup](https://github.com/yaapu/FrskyLuaGCS/wiki/3-Horus-Setup)
+- [Operation](https://github.com/yaapu/FrskyLuaGCS/wiki/4-Operation)
+- [Display Abbreviations](https://github.com/yaapu/FrskyLuaGCS/wiki/5-Abbreviations)
+- [Adding Custom Pages](https://github.com/yaapu/FrskyLuaGCS/wiki/6-Customization)
+- [Advanced Customizaton](https://github.com/yaapu/FrskyLuaGCS/wiki/7-Advanced-Customization)
+- [Technical Deep Dive](https://github.com/yaapu/FrskyLuaGCS/wiki/8-Technical-Deep-Dive)
 
 ## Example Displays 
 ### Taranis
