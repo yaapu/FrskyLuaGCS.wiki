@@ -26,7 +26,7 @@ FPort: R-XSR, R9mm, R9mini
 FPort2: Archer series
 
 ## Autopilot
-Any autopilot running ArduPilot firmware dated after May ??, 2020 has support for these scripts using Sport and Fport. Note that current stable releases may not support this unless they were dated after this date.
+Any autopilot running ArduPilot firmware dated after November 2020 has support for these scripts using Sport, Fport and recentely FPort2. Note that current stable releases may not support this unless they were dated after this date.
 
 Some autopilots' UARTs can be configured to connect to the receiver's SPort or FPort pin directly, while others may need a bi-directional inverter or cable. [See here for more information](https://ardupilot.org/copter/docs/common-frsky-passthrough.html#required-compatible-hardware).
 
