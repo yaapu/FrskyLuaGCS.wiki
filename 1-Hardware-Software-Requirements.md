@@ -19,9 +19,11 @@ Only a few receivers currently support FPort: the R-XSR, and the R9 series. The 
 
 ## Tested Hardware List (Frsky unless noted otherwise)
 
-SPort: XSR, R-XSR, X4R, R9MM 
+SPort: XSR, R-XSR, X4R, X6R, X8R R9mm, R9mini 
 
-FPort: R-XSR, R9MM
+FPort: R-XSR, R9mm, R9mini
+
+FPort2: Archer series
 
 ## Autopilot
 Any autopilot running ArduPilot firmware dated after May ??, 2020 has support for these scripts using Sport and Fport. Note that current stable releases may not support this unless they were dated after this date.
